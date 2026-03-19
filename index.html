@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Pulse - Real-time Global Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <h1 class="logo">🌐 World Pulse</h1>
+      <span class="tagline">Real-time Global Data Dashboard</span>
+    </div>
+    <div class="header-right">
+      <div class="status-indicators">
+        <span class="status-dot" id="status-iss" title="ISS Tracker"></span>
+        <span class="status-dot" id="status-weather" title="Weather"></span>
+        <span class="status-dot" id="status-crypto" title="Crypto"></span>
+        <span class="status-dot" id="status-hn" title="Hacker News"></span>
+      </div>
+      <span class="last-updated" id="last-updated">Loading...</span>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="card card-iss" id="chart-iss">
+      <div class="card-loading">Loading ISS data...</div>
+    </section>
+    <section class="card card-weather" id="chart-weather">
+      <div class="card-loading">Loading weather data...</div>
+    </section>
+    <section class="card card-crypto" id="chart-crypto">
+      <div class="card-loading">Loading crypto data...</div>
+    </section>
+    <section class="card card-hn" id="chart-hn">
+      <div class="card-loading">Loading Hacker News...</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Powered by Open-Meteo, Open Notify, CoinGecko, Hacker News API</span>
+    <span>Built with TypeScript + ECharts + Vite</span>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
